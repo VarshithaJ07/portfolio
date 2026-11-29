@@ -21,6 +21,6 @@ npm run preview
 
 The site is configured for the repository path `/portfolio/`. Every push to `main` runs the workflow in `.github/workflows/deploy.yml`, which installs the locked dependencies, runs ESLint, builds the site, and deploys `dist` to GitHub Pages.
 
-In the repository settings, enable **Pages** with **GitHub Actions** as the build and deployment source. The published site will be available at:
+The workflow attempts to enable GitHub Pages automatically. If GitHub requires a repository owner to enable it, open **Settings → Pages** and choose **GitHub Actions** as the build and deployment source. The published site will be available at:
 
 https://varshithaj07.github.io/portfolio/
