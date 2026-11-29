@@ -1,16 +1,26 @@
-# React + Vite
+# Varshitha J — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React portfolio built with Vite. Project images, profile photos, certificates, and the resume are bundled with the site.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```sh
+npm ci
+npm run dev
+```
 
-## React Compiler
+## Verify a production build
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```sh
+npm run lint
+npm run build
+npm run preview
+```
 
-## Expanding the ESLint configuration
+## Deploy to GitHub Pages
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The site is configured for the repository path `/portfolio/`. Every push to `main` runs the workflow in `.github/workflows/deploy.yml`, which installs the locked dependencies, runs ESLint, builds the site, and deploys `dist` to GitHub Pages.
+
+In the repository settings, enable **Pages** with **GitHub Actions** as the build and deployment source. The published site will be available at:
+
+https://varshithaj07.github.io/portfolio/
